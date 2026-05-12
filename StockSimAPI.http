@@ -1,0 +1,6 @@
+@StockSimAPI_HostAddress = http://localhost:5128
+
+GET {{StockSimAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
